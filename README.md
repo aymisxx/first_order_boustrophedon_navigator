@@ -1,6 +1,6 @@
 # **First-Order Boustrophedon Navigator** (ROS2)
 
-**Author:** Ayushman M. (https://github.com/infinitepriest)  
+**Author:** Ayushman M. (https://github.com/lightfallpriest)  
 **Platform:** ROS2 Humble + turtlesim
 
 ---
